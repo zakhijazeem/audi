@@ -1,0 +1,282 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background-color: #020203;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+    background-color: #020203;
+    color: #fcfcfd;
+    padding: 0px 60px;
+    
+
+}
+.menu-btn{
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    border: transparent;
+    color: white;
+}
+.menu-btn:hover{
+    cursor: pointer;
+}
+.menu-btn p{
+    font-size: 14px;
+    margin-left: 10px;
+}
+.logo{
+    margin-left: -30px;
+}
+.bg-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 0px 60px;
+    color: #fcfcfd;
+    background-image: url(https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:1eb22f7d-578c-45d9-9ed8-69dd5b8ef844/as/1920x1080_A260232_large.jpg?width=1440);
+    height: 750px;
+}
+.bg-section h2{
+    font-size: 36px;
+    padding-bottom: 10px;
+}
+.bg-head{
+    width: 1220px;
+    font-size: 36px;
+    margin-bottom: 0px;
+}
+.bg-text{
+    width: 1220px;
+    margin-bottom: 20px;
+}
+.bg-btn{
+     width: 1220px;
+    margin-bottom: 30px;
+}
+.discover-btn{
+    color: #fcfcfd;
+    padding: 12px 24px;
+    height: 48px;
+    width: 145px;
+    background-color: #657081;
+    border: transparent;
+    border-radius: 30px;
+}
+.discover-btn:hover{
+    background-color: #454f5f;
+    cursor: pointer;
+}
+.news-section{
+    background-color: #101319;
+    padding: 70px 60px;
+    color: #fcfcfd;
+}
+.news-section h1{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 50px;
+}
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 15px;
+    row-gap: 100px;
+}
+.card{
+    background-color: transparent;
+    border-radius: 20px;
+    overflow: hidden;
+    width: 50%px;
+}
+.card img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 20px;
+}
+.card-content{
+    padding: 20px;
+}
+.card-content span{
+    font-size: 18px;
+    margin-left: 5px;
+}
+.date{
+    font-size: 14px;
+    opacity: 0.7;
+}
+.card h2{
+    margin: 12px 0px;
+    font-size: 22px;
+}
+.card p{
+    font-size: 15px;
+    line-height: 1.6;
+    opacity: 0.85;
+}
+.read-more{
+    display: inline-block;
+    margin-top: 15px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid white;
+}
+.read-more:hover{
+    color: #929292;
+    border-bottom: 1xp solid #929292;
+    margin-right: 5px;
+}
+.last-text{
+    margin-top: 40px;
+}
+
+
+
+
+
+.foot-panel1{
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    padding: 0px 60px;
+    height: 50px;
+    background-color: #020203;
+}
+.back-to-btn{
+    background-color: transparent;
+    border: transparent;
+    color: #fcfcfd;
+    font-size: 15px;
+}
+.back-to-btn :hover{
+    cursor: pointer;
+}
+.back-to-btn img{
+    margin-left: 10px;
+}
+.foot-panel2{
+    padding: 30px 60px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #020203;
+    color: #fcfcfd;
+}
+ul a{
+    display: block;
+    padding-bottom: 15px;
+}
+ul p{
+    font-weight: 600;
+    padding-bottom: 20px;
+}
+ul a:hover{
+    color: #9b9b9c;
+}
+.foot-list{
+    width: 385px;
+}
+.foot-panel3{
+    display: flex;
+    justify-content: flex-end;
+    height: 50px;
+    background-color: #020203;
+    padding: 0px 60px;
+}
+.circle{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    background-color: #181d25;
+    border-radius: 50px;
+    margin-left: 10px;
+}
+.social-media{
+    display: flex;
+}
+.social-media i{ 
+    color: #fcfcfd;
+    font-size: 15px;
+}
+.divider{
+    height: 1px;
+    background-color: #9b9b9b;
+    margin: 10px 60px;
+}   
+.foot-panel4{
+    padding-top: 40px;
+    background-color: #020203;
+    height: 100px;
+}
+.copy{
+    padding: 0px 60px;
+    display: flex;
+    align-items: center;
+    color: #fcfcfd;
+    font-size: 14px;
+}
+.copy p{
+    padding-right: 40px;
+    opacity: 0.85;
+}
+.copy a{
+    padding-left: 16px;
+}
+.copy a:hover{
+    color: #8f949b;
+}
+.language{
+    display: flex;
+    border: 1px solid #bebebe;
+    background-color: #181d2599;
+    padding: 10px 10px;
+    border-radius: 6px;
+    color: #fcfcfd;
+    margin-left: 50px;
+    cursor: pointer;
+}
+.language p{
+    font-size: 20px;
+    padding-right: 10px;
+    padding-left: 15px;
+}
+.language img{
+    margin-left: 10px;
+}
+.language:hover{
+    background-color: #1f242b;
+}
+.inside-lang i{
+    font-size: 20px;
+    color: #fcfcfd;
+}
+.foot-panel5{
+    display: flex;
+    align-items: center;
+    padding: 0px 60px;
+    background-color: #020203;
+    color: #fcfcfd;
+    height: 150px;
+    font-size: 14px;
+}
+.notice p{
+    opacity: 0.85;
+    margin-bottom: 60px;
+}
+.notice p:hover{
+    cursor: pointer;
+}
